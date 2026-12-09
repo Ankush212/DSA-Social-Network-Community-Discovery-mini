@@ -100,3 +100,28 @@ DSU is preferable for incremental friendship additions; BFS/DFS for static compo
 - DSU, path compression, union by size
 - BFS/DFS traversal
 - Complexity analysis and benchmarking
+
+## Screenshots
+Pytest output showing 20 passed
+
+<img width="1122" height="913" alt="image" src="https://github.com/user-attachments/assets/f997839e-9349-44f1-adb5-1be90b67c892" />
+
+Initial friendship input
+
+<img width="1122" height="257" alt="image" src="https://github.com/user-attachments/assets/bf3cc23b-0f02-4df6-ba2f-c2cac7ef10dc" />
+
+<img width="1122" height="587" alt="image" src="https://github.com/user-attachments/assets/404b184b-4471-45b6-a4f0-f8ad302662dd" />
+
+Communities detected
+
+<img width="878" height="456" alt="image" src="https://github.com/user-attachments/assets/034554f2-464e-49c6-9d48-446e991204a6" />
+
+Connectivity check between users 2 and 3
+
+<img width="890" height="353" alt="image" src="https://github.com/user-attachments/assets/4cfc5a25-7e33-4389-9435-25aa1e27cfee" />
+
+Generated graph visualization
+
+<img width="715" height="346" alt="image" src="https://github.com/user-attachments/assets/b51dfeb7-ac15-42ab-af07-636cfdbf7b12" />
+
+<img width="959" height="731" alt="image" src="https://github.com/user-attachments/assets/4d154e11-058b-4396-aab1-2be5665c35ed" />
