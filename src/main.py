@@ -4,6 +4,8 @@ from __future__ import annotations
 from src.dsu import DSU
 from src.graph_bfs import Graph
 
+from typing import List, Tuple
+
 
 def _read_int(prompt: str) -> int:
     while True:
@@ -54,6 +56,7 @@ def main() -> None:
     g = Graph(users)
     dsu = DSU(users)
     print("Enter friendships one per line as 'u v'. Empty line to finish.")
+    edges: List[Tuple[int, int]] = []
     while True:
         s = input("friendship 'u v' or blank: ").strip()
         if not s:
@@ -70,6 +73,7 @@ def main() -> None:
         try:
             g.add_edge(u, v)
             dsu.add_friendship(u, v)
+            edges.append((u, v))
         except ValueError as e:
             print("Error:", e)
 
@@ -96,6 +100,7 @@ def main() -> None:
                 before = dsu.get_component_count()
                 g.add_edge(u, v)
                 merged = dsu.add_friendship(u, v)
+                edges.append((u, v))
                 after = dsu.get_component_count()
                 print(f"merged={merged}, count {before}->{after}")
             except ValueError as e:
@@ -123,9 +128,7 @@ def main() -> None:
             try:
                 from src.graph_visualization import draw_components
                 comps = dsu.get_communities()
-                edges = []
-                # reconstruct not stored; skip edges list
-                draw_components(users, [], comps, "Social Network Communities", "results/graph.png")
+                draw_components(users, edges, comps, "Social Network Communities", "results/graph.png")
                 print("Saved results/graph.png")
             except Exception as e:
                 print("Visualization error:", e)
