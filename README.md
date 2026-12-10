@@ -34,6 +34,24 @@ CaseStudy07_SocialNetwork/
   presentation/
 ```
 
+## System Architecture & End-to-End Flow
+
+```mermaid
+flowchart TD
+    A["Input: Users (V) & Friendships (E)"] --> B["Entry Point (src/main.py)"]
+    B --> C{"Algorithm Selection"}
+    C -->|"Static Discovery"| D["Adjacency List (src/graph_bfs.py)"]
+    D --> E["BFS / DFS Traversal"]
+    C -->|"Incremental Updates"| F["DSU (src/dsu.py): Path Compression + Union by Size"]
+    F --> G["add_friendship(u, v) & get_communities()"]
+    E --> H["Detected Communities & Connectivity"]
+    G --> H
+    H --> I["CLI Output (src/main.py)"]
+    H --> J["Graph Plot (src/graph_visualization.py -> results/graph.png)"]
+    H --> K["Benchmarks (benchmarks/benchmark.py -> results/*.csv)"]
+    H --> L["Slides (presentation/create_presentation.py)"]
+```
+
 ## Installation (Windows PowerShell)
 ```powershell
 python -m venv .venv
