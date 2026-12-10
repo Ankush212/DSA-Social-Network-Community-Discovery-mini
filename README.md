@@ -134,9 +134,14 @@ Communities detected
 
 <img width="878" height="456" alt="image" src="https://github.com/user-attachments/assets/034554f2-464e-49c6-9d48-446e991204a6" />
 
-Connectivity check between users 2 and 3
+Connectivity check between users 10
 
-<img width="890" height="353" alt="image" src="https://github.com/user-attachments/assets/4cfc5a25-7e33-4389-9435-25aa1e27cfee" />
+<img width="420" height="506" alt="image" src="https://github.com/user-attachments/assets/980ac447-e8b0-47f2-80a1-5afbb0a627a1" />
+
+Another 10 users 
+
+<img width="605" height="647" alt="image" src="https://github.com/user-attachments/assets/715c5265-b9d1-4953-9293-3f5e43c73d34" />
+
 
 Generated graph visualization
 
